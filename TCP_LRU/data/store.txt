@@ -1,0 +1,2 @@
+fromX 10
+fromY 20
